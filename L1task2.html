@@ -1,0 +1,128 @@
+<!-- Level 1 Task 2 -->
+<html>
+<head>
+    <title>HBGEN.| AI Solutions</title>
+    <style>
+        :root {
+            --primary: #00d4ff;
+            --secondary: #0056b3;
+            --dark: #0a0b10;
+            --gray: #1e1e26;
+            --text: #ffffff;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--dark); 
+            color: var(--text); 
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        header {
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(10, 11, 16, 0.95);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--primary); }
+        nav a { color: #ccc; text-decoration: none; margin-left: 30px; font-size: 0.9rem; transition: 0.3s; }
+        nav a:hover { color: var(--primary); }
+        .hero {
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 10%;
+            background: radial-gradient(circle at center, #1a1b2e 0%, #0a0b10 100%);
+        }
+        .hero-content h1 { font-size: 4.5rem; line-height: 1.1; margin-bottom: 20px; }
+        .hero-content span { color: var(--primary); }
+        .hero-content p { font-size: 1.2rem; color: #888; max-width: 600px; margin: 0 auto 30px; }
+        .cta-btn {
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .cta-btn:hover { 
+            transform: scale(1.05); 
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.4); 
+        }
+        .features { padding: 100px 8%; text-align: center; }
+        .section-title { margin-bottom: 60px; font-size: 2.5rem; }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .feature-box {
+            background: var(--gray);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid #333;
+            transition: 0.3s;
+        }
+        .feature-box:hover { border-color: var(--primary); transform: translateY(-10px); }
+        .feature-box h3 { margin: 20px 0 10px; color: var(--primary); }
+        footer {
+            padding: 50px 8%;
+            background: #050505;
+            border-top: 1px solid #222;
+            text-align: center;
+            color: #555;
+        }
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.5rem; }
+            nav { display: none; } /* Simplified for learning */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">HBGEN.</div>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#">Pricing</a>
+            <a href="#">Docs</a>
+            <a href="#" class="cta-btn" style="padding: 8px 20px;">Login</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Future of <span>AI Automation</span></h1>
+            <p>Streamline your workflow with our next-generation neural processing engine. Built for developers, by developers.</p>
+            <a href="#features" class="cta-btn">Get Started</a>
+        </div>
+    </section>
+    <section id="features" class="features">
+        <h2 class="section-title">Why Choose HBGEN?</h2>
+        <div class="feature-grid">
+            <div class="feature-box">
+                <h3>Lightning Fast</h3>
+                <p>Processes data at the edge with sub-10ms latency for real-time applications.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Secure by Design</h3>
+                <p>End-to-end encryption ensures your data never leaves your private environment.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Easy Integration</h3>
+                <p>One line of code is all it takes to connect our API to your existing tech stack.</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2026 HBGEN. All rights reserved.</p>
+        <p style="font-size: 0.8rem; margin-top: 10px;">Created for Web Dev.</p>
+    </footer>
+</body>
+</html>
